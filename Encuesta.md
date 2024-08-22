@@ -29,15 +29,15 @@
 
 - Pregrado
 - Maestría
-#Respuestas
+# Respuestas
 
 
-![image](https://github.com/user-attachments/assets/880e508d-9f30-4aae-b434-bb926977a250)
-![image](https://github.com/user-attachments/assets/48d9f099-c7ad-4dd6-a842-38411b162d3c)
-![image](https://github.com/user-attachments/assets/98260f1d-1bd8-4519-9201-ca3e00008b76)
-![image](https://github.com/user-attachments/assets/0df02d32-a7a9-4e48-a945-8ba8aead9704)
-![image](https://github.com/user-attachments/assets/9b94f47c-bdbb-4ca0-b919-2ca80ef1b6af)
-![image](https://github.com/user-attachments/assets/cf31bea9-3b5d-40be-9d76-7b66822958dd)
+- ![image](https://github.com/user-attachments/assets/880e508d-9f30-4aae-b434-bb926977a250)
+- ![image](https://github.com/user-attachments/assets/48d9f099-c7ad-4dd6-a842-38411b162d3c)
+- ![image](https://github.com/user-attachments/assets/98260f1d-1bd8-4519-9201-ca3e00008b76)
+- ![image](https://github.com/user-attachments/assets/0df02d32-a7a9-4e48-a945-8ba8aead9704)
+- ![image](https://github.com/user-attachments/assets/9b94f47c-bdbb-4ca0-b919-2ca80ef1b6af)
+- ![image](https://github.com/user-attachments/assets/cf31bea9-3b5d-40be-9d76-7b66822958dd)
 
 
 
