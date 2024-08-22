@@ -30,6 +30,8 @@
 - Pregrado
 - Maestría
 #Respuestas
+
+
 ![image](https://github.com/user-attachments/assets/880e508d-9f30-4aae-b434-bb926977a250)
 ![image](https://github.com/user-attachments/assets/48d9f099-c7ad-4dd6-a842-38411b162d3c)
 ![image](https://github.com/user-attachments/assets/98260f1d-1bd8-4519-9201-ca3e00008b76)
