@@ -2,5 +2,6 @@
 
 ## Grupo: W2
 ## Integrantes
-.. Miguel Parra
-.. Luz Stella OCHOA
+| Nombre ------------ | Usuario ----------------|
+| Miguel Parra       | ma.parrat@uniandes.edu.co     |
+| Luz Stella Ochoa    |luz.ochoa@uniandes.edu.co |
